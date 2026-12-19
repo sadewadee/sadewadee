@@ -1,0 +1,54 @@
+name: Build profile cards
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # daily, 05:17 in Bali
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - profile/content.json
+      - profile/build.py
+      - profile/fonts/**
+      - profile/requirements.txt
+      - .github/workflows/profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: profile/requirements.txt
+
+      - run: pip install -r profile/requirements.txt
+
+      - name: Build cards with live stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: a classic PAT with read:user lets private contributions count too.
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+        run: python profile/build.py --fetch
+
+      - name: Commit if anything changed
+        run: |
+          git add -A profile/dist profile/stats.json README.md
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile cards"
+          git push

@@ -1,0 +1,171 @@
+{
+  "user": "sadewadee",
+  "hero": {
+    "link": "https://sadewa.my.id",
+    "kicker": "SADEWA.MY.ID / DENPASAR, BALI",
+    "name": "SADEWA",
+    "headline": "I build the infrastructure small businesses run on.",
+    "body": "Founder & CTO of Mordenhost. Hosting and email for small businesses, plus the tools we build in-house to run them.",
+    "strip": "FOUNDER & CTO, MORDENHOST / FOUNDER, WEDESIGN / SHIPPING SINCE 2018"
+  },
+  "thesis": {
+    "label": [
+      "THESIS"
+    ],
+    "quote": "Small businesses need the same infrastructure as big ones: hosting, email that lands, data, automation. They just can't build it. We do, and rent it to them.",
+    "why_now": "WHY NOW: AI AGENTS MAKE A SMALL TEAM BEHAVE LIKE A LARGE ONE."
+  },
+  "ventures": {
+    "label": [
+      "VENTURES"
+    ],
+    "items": [
+      {
+        "status": "LIVE",
+        "name": "Mordenhost",
+        "desc": "Web hosting and email for small businesses, run from Bali.",
+        "domain": "MORDENHOST.COM",
+        "link": "https://mordenhost.com",
+        "highlight": true
+      },
+      {
+        "status": "LIVE",
+        "name": "WeDesign",
+        "desc": "Web agency: design, build and maintenance.",
+        "domain": "WEDESIGN.ID",
+        "link": "https://wedesign.id"
+      },
+      {
+        "status": "BUILDING",
+        "name": "Gosent",
+        "desc": "Email sending API with official Node.js and Python SDKs.",
+        "domain": "GOSENT.NET",
+        "link": "https://gosent.net"
+      },
+      {
+        "status": "COMING SOON",
+        "name": "Mordenreach",
+        "desc": "Outreach platform for small businesses: find leads, reach them.",
+        "domain": null,
+        "link": null
+      }
+    ]
+  },
+  "principle": {
+    "label": [
+      "PRINCIPLE"
+    ],
+    "link": "https://mordenhost.com",
+    "kicker": "HOW MORDENHOST PRICES",
+    "headline": "Renewal price = signup price.",
+    "body": "No teaser discounts that double in year two. Customers pay the same price every year."
+  },
+  "inhouse": {
+    "label": [
+      "BUILT",
+      "IN-HOUSE"
+    ],
+    "heading": "What we own instead of rent.",
+    "items": [
+      {
+        "tag": "INFRA",
+        "title": "Provisioning in Go",
+        "proof": "whm2bunny: automated DNS and CDN setup from WHM to Bunny."
+      },
+      {
+        "tag": "DATA",
+        "title": "Anti-detection data collection",
+        "proof": "Foxhound: Go scraping framework with native Camoufox."
+      },
+      {
+        "tag": "AI",
+        "title": "Agents that do real work",
+        "proof": "Hera agent, dev-squad plugin, Discord and Elementor MCP servers."
+      },
+      {
+        "tag": "WORDPRESS",
+        "title": "WordPress at scale",
+        "proof": "Morden Toolkit and Morden Security plugins for our own fleet."
+      }
+    ]
+  },
+  "track": {
+    "label": [
+      "TRACK",
+      "RECORD"
+    ],
+    "link": "https://github.com/sadewadee?tab=repositories",
+    "timeline": [
+      {
+        "year": "2018",
+        "label": "FIRST COMMITS",
+        "desc": "WooCommerce and WordPress tooling"
+      },
+      {
+        "year": "2025",
+        "label": "WORDPRESS SUITE",
+        "desc": "Security, toolkit and log plugins"
+      },
+      {
+        "year": "2026",
+        "label": "GO + AI",
+        "desc": "Foxhound, Hera, MCP servers, Gosent SDKs"
+      },
+      {
+        "year": "NOW",
+        "label": "MORDENHOST",
+        "desc": "Rebuilding the stack in Go"
+      }
+    ],
+    "primary_language": "GO"
+  },
+  "oss": {
+    "label": [
+      "OPEN SOURCE"
+    ],
+    "items": [
+      {
+        "name": "Foxhound",
+        "desc": "Go scraping framework with native anti-detection",
+        "tag": "GO",
+        "repo": "foxhound"
+      },
+      {
+        "name": "Hera",
+        "desc": "Multi-platform AI agent, 12 LLM providers",
+        "tag": "GO",
+        "repo": "hera-agent"
+      },
+      {
+        "name": "dev-squad",
+        "desc": "Claude Code plugin with 11 specialist agents",
+        "tag": "SHELL",
+        "repo": "dev-squad-plugin"
+      },
+      {
+        "name": "discord-mcp-go",
+        "desc": "Discord MCP server, one binary, 84 tools",
+        "tag": "GO",
+        "repo": "discord-mcp-go"
+      },
+      {
+        "name": "whm2bunny",
+        "desc": "WHM to Bunny DNS and CDN provisioning",
+        "tag": "GO",
+        "repo": "whm2bunny"
+      },
+      {
+        "name": "gosent-node",
+        "desc": "Node.js SDK for the Gosent email API",
+        "tag": "TS",
+        "repo": "gosent-node"
+      }
+    ]
+  },
+  "footer": {
+    "headline": "See the companies.",
+    "button": "MORDENHOST.COM",
+    "link": "https://mordenhost.com",
+    "strip": "PRINTED IN DENPASAR, BALI"
+  }
+}
