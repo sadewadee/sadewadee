@@ -116,6 +116,14 @@ T = {
 }
 
 
+def fit(style, text, maxw, min_size=28):
+    """Largest size of `style` (down to min_size) at which `text` fits in maxw."""
+    font, size, track, lh = T[style]
+    while size > min_size and F[font].width(text, size, track) > maxw:
+        size -= 1
+    return (font, size, track, lh)
+
+
 def wrap(style, text, maxw):
     font, size, track, _ = T[style] if isinstance(style, str) else style
     words, lines, cur = text.split(), [], ""
@@ -380,7 +388,7 @@ def track(c, theme, stats):
         if live:
             k.square(x + 20, sy + 20, t["blue"], s=9)
             k.text("tag", "LIVE", x + 36, sy + 30, t["blue"], hi=x + sw - 20)
-        k.text("stat", num, x + 20, sy + 30 + 52 * 0.74 + 14, t["fg"], hi=x + sw - 20)
+        k.text(fit("stat", num, sw - 40), num, x + 20, sy + 30 + 52 * 0.74 + 14, t["fg"], hi=x + sw - 20)
         for j, ln in enumerate(label):
             k.text("label", ln, x + 20, sy + sh - 44 + j * 22, t["muted"], hi=x + sw - 20)
     k.h = sy + sh + 48
